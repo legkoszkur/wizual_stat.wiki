@@ -1,0 +1,13 @@
+Welcome to the wizual_stat wiki!
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\1)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\2)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\3)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\4)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\5)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\6)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\7)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\8)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\9)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\10)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\11)
+![](C:\Users\Janusz\Desktop\zdjęcia_repo\12)
